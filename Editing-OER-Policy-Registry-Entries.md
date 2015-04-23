@@ -10,7 +10,7 @@ There are two ways of loading an existing policy into the form in order to edit 
 
 ### From The Policy Page
 
-Alternatively, rather than having to type the name, you can navigate to the page for the OER Policy Registry entry that you wish to edit and click on the "Edit with form" tab at the top right of the page.
+You can navigate to the page for the OER Policy Registry entry that you wish to edit and click on the "Edit with form" tab at the top right of the page.
 
 You can find a listing of policy pages here:
 
